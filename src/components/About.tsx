@@ -1,7 +1,7 @@
 import { RevealOnScroll } from '@/components/RevealOnScroll'
 import SplitText from '@/components/SplitText'
 import { Separator } from '@/components/ui/separator'
-import { ABOUT_CONTENT, SITE_META } from '@/data/portfolio'
+import { ABOUT_CONTENT} from '@/data/portfolio'
 
 interface AboutProps {
   prefersReducedMotion: boolean
