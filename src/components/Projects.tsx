@@ -50,7 +50,7 @@ export function Projects({ prefersReducedMotion }: ProjectsProps) {
         </div>
 
         <p className="font-mono text-xs leading-relaxed text-[#5F6058] md:col-span-4 md:col-start-9">
-          [Section Intro Placeholder] A curated set of recent engineering builds,
+          A curated set of recent engineering builds,
           highlighting architecture, interface precision, and shipped code.
         </p>
       </div>

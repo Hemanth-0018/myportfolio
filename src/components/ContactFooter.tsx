@@ -89,7 +89,7 @@ export function ContactFooter({
 
           <div>
             <p className="font-mono text-[11px] tracking-wider text-[#F7F5EF]/60 uppercase md:text-right">
-              Social Channels (Placeholder Links)
+              Social Channels 
             </p>
             <ul className="mt-3 flex flex-wrap items-center gap-6 md:justify-end">
               {SOCIAL_LINKS.map((social) => (

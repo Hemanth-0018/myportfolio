@@ -46,7 +46,7 @@ export function Skills({ prefersReducedMotion }: SkillsProps) {
         </div>
 
         <p className="font-mono text-xs leading-relaxed text-[#5F6058] md:col-span-4 md:col-start-9">
-          [Skills Note Placeholder] Core languages, frameworks, and tools used
+           Core languages, frameworks, and tools used
           to design, build, and ship production web software.
         </p>
       </div>
